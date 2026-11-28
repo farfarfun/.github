@@ -1218,60 +1218,6 @@
       ],
       "homepage": null
     },
-    "funread": {
-      "description": "Legado（阅读 APP）书源与 RSS 源的管理工具库 - 支持书源解析、校验与批量处理",
-      "keywords": [
-        "farfarfun",
-        "python",
-        "bookstore",
-        "legado",
-        "rss"
-      ],
-      "homepage": "https://pypi.org/project/funread/"
-    },
-    "funread-api": {
-      "description": "",
-      "keywords": [],
-      "homepage": null
-    },
-    "funread-cache": {
-      "description": "Legado（阅读 APP）书源与订阅源快照仓库 — 托管分片 JSON 书源、source.json/rss 与 HTML 统计报告，经 GitHub Pages 分发并由 Actions 同步到 Gitee",
-      "keywords": [
-        "book-source",
-        "bookshelf",
-        "farfarfun",
-        "github-pages",
-        "json-data",
-        "legado",
-        "rss",
-        "gitee-sync"
-      ],
-      "homepage": "https://farfarfun.github.io/funread-cache/"
-    },
-    "funread-dat": {
-      "description": "Legado 书源/RSS 订阅源数据生产脚本 — 抓取并生成书源与订阅源，经 fundrive 的 GithubDrive 上传发布到 funread-cache 仓库，附 rss 历史归档",
-      "keywords": [
-        "automation",
-        "book-source",
-        "data-pipeline",
-        "farfarfun",
-        "fundrive",
-        "legado",
-        "python",
-        "rss"
-      ],
-      "homepage": null
-    },
-    "funread-dev": {
-      "description": "",
-      "keywords": [],
-      "homepage": null
-    },
-    "funread-web": {
-      "description": "",
-      "keywords": [],
-      "homepage": null
-    },
     "funrec": {
       "description": "基于 PyTorch 的推荐系统与 CTR 预估算法库，按论文年份组织模型实现（CCPM、PNN 等），包含特征输入、交互层与序列注意力组件，大量代码移植自 DeepCTR-Torch",
       "keywords": [

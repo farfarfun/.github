@@ -27,18 +27,19 @@
 
 ## 🗂️ 组织矩阵
 
-本组织是 farfarfun 的主组织，新项目默认在此孵化；当某一方向的仓库数量与功能完整度达到一定规模后，即从本组织毕业、独立为子组织。`farfarfun-drive` 与 `farfarfun-utools` 均由此路径独立，原 `farfarfun/<repo>` 链接继续重定向。规划阶段已确定为独立产品线的，则直接建立子组织，`farfarfun-skill` 与 `farfarfun-skills` 属于此类。因此下表并非预先划定的固定分类，会随产品线演进持续调整。
+本组织是 farfarfun 的主组织，新项目默认在此孵化；当某一方向的仓库数量与功能完整度达到一定规模后，即从本组织毕业、独立为子组织。`farfarfun-drive`、`farfarfun-utools` 与 `farfarfun-read` 均由此路径独立，原 `farfarfun/<repo>` 链接继续重定向。规划阶段已确定为独立产品线的，则直接建立子组织，`farfarfun-skill` 与 `farfarfun-skills` 属于此类。因此下表并非预先划定的固定分类，会随产品线演进持续调整。
 
 | 组织 | 产物 | 定位 | 仓库数 |
 |------|------|------|--------|
-| **[farfarfun](https://github.com/farfarfun)**（本组织） | Python 包 | 新项目孵化地，以及 `far*` 基础工具链与 `fun*` 领域应用库，发布至 PyPI | 139 |
+| **[farfarfun](https://github.com/farfarfun)**（本组织） | Python 包 | 新项目孵化地，以及 `far*` 基础工具链与 `fun*` 领域应用库，发布至 PyPI | 132 |
 | [farfarfun-drive](https://github.com/farfarfun-drive) | 网盘 / 云存储 | `fundrive` 统一接口框架、各网盘驱动，以及蓝奏云 SDK 与客户端 | 11 |
+| [farfarfun-read](https://github.com/farfarfun-read) | 阅读 / 书源 | `funread` 核心库、服务端、Web/桌面与移动客户端，以及 Legado 书源快照 | 9 |
 | [farfarfun-skill](https://github.com/farfarfun-skill) | AI Agent Skill | **自研** Skill 的源头仓库，覆盖项目治理、服务规范与多语言开发规范 | 7 |
 | [farfarfun-skills](https://github.com/farfarfun-skills) | Skill 镜像 | 社区 Skill 与上述自研 Skill 的聚合镜像，每小时与上游同步并镜像至 Gitee | 26 |
 | [farfarfun-utools](https://github.com/farfarfun-utools) | uTools 插件 | 自研 uTools 插件，覆盖 AI 聊天、网址导航与两步验证码 | 5 |
 | [farfarfun-game](https://github.com/farfarfun-game) | 游戏 | FunGame 的 Web 游戏与多端客户端 | 2 |
 
-> **如何定位所需仓库**：通用 Python 工具见本组织；网盘与云存储见 `farfarfun-drive`；提交 Skill 的 issue 或 PR 见 `farfarfun-skill`（镜像组织不接受 PR）；批量安装 Skill（含社区项目）见 `farfarfun-skills`；uTools 插件见 `farfarfun-utools`；FunGame 客户端见 `farfarfun-game`。
+> **如何定位所需仓库**：通用 Python 工具见本组织；网盘与云存储见 `farfarfun-drive`；阅读与 Legado 书源见 `farfarfun-read`；提交 Skill 的 issue 或 PR 见 `farfarfun-skill`（镜像组织不接受 PR）；批量安装 Skill（含社区项目）见 `farfarfun-skills`；uTools 插件见 `farfarfun-utools`；FunGame 客户端见 `farfarfun-game`。
 >
 > 未在上述组织中找到的项目，通常仍在本组织孵化，可直接按仓库名检索。
 
@@ -53,7 +54,7 @@
 | [utools-funchat](https://github.com/farfarfun-utools/utools-funchat) | uTools AI 聊天插件，多角色 AI 好友、角色市场、话题回溯，本地优先 | ![Vue](https://img.shields.io/badge/Vue-3-42b883?style=flat-square) |
 | [utools-funotp](https://github.com/farfarfun-utools/utools-funotp) | uTools 两步验证码插件，本地管理 TOTP 账号，离线生成动态码 | ![Vue](https://img.shields.io/badge/Vue-3-42b883?style=flat-square) |
 | [farcache](https://github.com/farfarfun/farcache) | 轻量函数缓存装饰器库，内存 / 磁盘 / Pickle 多种策略，原生支持 async | [![PyPI](https://img.shields.io/pypi/v/farcache?style=flat-square)](https://pypi.org/project/farcache/) |
-| [funread](https://github.com/farfarfun/funread) | Legado（阅读 APP）书源与 RSS 源的管理、解析与校验 | [![PyPI](https://img.shields.io/pypi/v/funread?style=flat-square)](https://pypi.org/project/funread/) |
+| [funread](https://github.com/farfarfun-read/funread) | Legado（阅读 APP）书源与 RSS 源的管理、解析与校验 | [![PyPI](https://img.shields.io/pypi/v/funread?style=flat-square)](https://pypi.org/project/funread/) |
 
 ---
 
@@ -82,7 +83,7 @@
 |  2 | [fundata](https://github.com/farfarfun/fundata)     | <img alt="Stars" src="https://img.shields.io/github/stars/farfarfun/fundata?style=flat-square&labelColor=black"/>   | <img alt="Forks" src="https://img.shields.io/github/forks/farfarfun/fundata?style=flat-square&labelColor=black"/>   | <img alt="Watchers" src="https://img.shields.io/github/watchers/farfarfun/fundata?style=flat-square&labelColor=black"/>   | [![fundata](https://static.pepy.tech/personalized-badge/fundata?period=total&units=international_system&left_color=black&right_color=red&left_text=Downloads)](https://pepy.tech/project/fundata)       | ![PyPI - Version](https://img.shields.io/pypi/v/fundata)   | ![PyPI - Format](https://img.shields.io/pypi/format/fundata)   | [![PyPi](https://img.shields.io/badge/PyPi-black?style=flat-square&logo=pypi)](https://pypi.org/project/fundata)   |
 |  3 | [funbuild](https://github.com/farfarfun/funbuild)   | <img alt="Stars" src="https://img.shields.io/github/stars/farfarfun/funbuild?style=flat-square&labelColor=black"/>  | <img alt="Forks" src="https://img.shields.io/github/forks/farfarfun/funbuild?style=flat-square&labelColor=black"/>  | <img alt="Watchers" src="https://img.shields.io/github/watchers/farfarfun/funbuild?style=flat-square&labelColor=black"/>  | [![funbuild](https://static.pepy.tech/personalized-badge/funbuild?period=total&units=international_system&left_color=black&right_color=red&left_text=Downloads)](https://pepy.tech/project/funbuild)    | ![PyPI - Version](https://img.shields.io/pypi/v/funbuild)  | ![PyPI - Format](https://img.shields.io/pypi/format/funbuild)  | [![PyPi](https://img.shields.io/badge/PyPi-black?style=flat-square&logo=pypi)](https://pypi.org/project/funbuild)  |
 |  4 | [funcoin](https://github.com/farfarfun/funcoin)     | <img alt="Stars" src="https://img.shields.io/github/stars/farfarfun/funcoin?style=flat-square&labelColor=black"/>   | <img alt="Forks" src="https://img.shields.io/github/forks/farfarfun/funcoin?style=flat-square&labelColor=black"/>   | <img alt="Watchers" src="https://img.shields.io/github/watchers/farfarfun/funcoin?style=flat-square&labelColor=black"/>   | [![funcoin](https://static.pepy.tech/personalized-badge/funcoin?period=total&units=international_system&left_color=black&right_color=red&left_text=Downloads)](https://pepy.tech/project/funcoin)       | ![PyPI - Version](https://img.shields.io/pypi/v/funcoin)   | ![PyPI - Format](https://img.shields.io/pypi/format/funcoin)   | [![PyPi](https://img.shields.io/badge/PyPi-black?style=flat-square&logo=pypi)](https://pypi.org/project/funcoin)   |
-|  5 | [funread](https://github.com/farfarfun/funread)     | <img alt="Stars" src="https://img.shields.io/github/stars/farfarfun/funread?style=flat-square&labelColor=black"/>   | <img alt="Forks" src="https://img.shields.io/github/forks/farfarfun/funread?style=flat-square&labelColor=black"/>   | <img alt="Watchers" src="https://img.shields.io/github/watchers/farfarfun/funread?style=flat-square&labelColor=black"/>   | [![funread](https://static.pepy.tech/personalized-badge/funread?period=total&units=international_system&left_color=black&right_color=red&left_text=Downloads)](https://pepy.tech/project/funread)       | ![PyPI - Version](https://img.shields.io/pypi/v/funread)   | ![PyPI - Format](https://img.shields.io/pypi/format/funread)   | [![PyPi](https://img.shields.io/badge/PyPi-black?style=flat-square&logo=pypi)](https://pypi.org/project/funread)   |
+|  5 | [funread](https://github.com/farfarfun-read/funread) | <img alt="Stars" src="https://img.shields.io/github/stars/farfarfun-read/funread?style=flat-square&labelColor=black"/> | <img alt="Forks" src="https://img.shields.io/github/forks/farfarfun-read/funread?style=flat-square&labelColor=black"/> | <img alt="Watchers" src="https://img.shields.io/github/watchers/farfarfun-read/funread?style=flat-square&labelColor=black"/> | [![funread](https://static.pepy.tech/personalized-badge/funread?period=total&units=international_system&left_color=black&right_color=red&left_text=Downloads)](https://pepy.tech/project/funread) | ![PyPI - Version](https://img.shields.io/pypi/v/funread) | ![PyPI - Format](https://img.shields.io/pypi/format/funread) | [![PyPi](https://img.shields.io/badge/PyPi-black?style=flat-square&logo=pypi)](https://pypi.org/project/funread) |
 |  6 | [funget](https://github.com/farfarfun/funget)       | <img alt="Stars" src="https://img.shields.io/github/stars/farfarfun/funget?style=flat-square&labelColor=black"/>    | <img alt="Forks" src="https://img.shields.io/github/forks/farfarfun/funget?style=flat-square&labelColor=black"/>    | <img alt="Watchers" src="https://img.shields.io/github/watchers/farfarfun/funget?style=flat-square&labelColor=black"/>    | [![funget](https://static.pepy.tech/personalized-badge/funget?period=total&units=international_system&left_color=black&right_color=red&left_text=Downloads)](https://pepy.tech/project/funget)          | ![PyPI - Version](https://img.shields.io/pypi/v/funget)    | ![PyPI - Format](https://img.shields.io/pypi/format/funget)    | [![PyPi](https://img.shields.io/badge/PyPi-black?style=flat-square&logo=pypi)](https://pypi.org/project/funget)    |
 |  7 | [funutil](https://github.com/farfarfun/funutil)     | <img alt="Stars" src="https://img.shields.io/github/stars/farfarfun/funutil?style=flat-square&labelColor=black"/>   | <img alt="Forks" src="https://img.shields.io/github/forks/farfarfun/funutil?style=flat-square&labelColor=black"/>   | <img alt="Watchers" src="https://img.shields.io/github/watchers/farfarfun/funutil?style=flat-square&labelColor=black"/>   | [![funutil](https://static.pepy.tech/personalized-badge/funutil?period=total&units=international_system&left_color=black&right_color=red&left_text=Downloads)](https://pepy.tech/project/funutil)       | ![PyPI - Version](https://img.shields.io/pypi/v/funutil)   | ![PyPI - Format](https://img.shields.io/pypi/format/funutil)   | [![PyPi](https://img.shields.io/badge/PyPi-black?style=flat-square&logo=pypi)](https://pypi.org/project/funutil)   |
 |  8 | [funtable](https://github.com/farfarfun/funtable)   | <img alt="Stars" src="https://img.shields.io/github/stars/farfarfun/funtable?style=flat-square&labelColor=black"/>  | <img alt="Forks" src="https://img.shields.io/github/forks/farfarfun/funtable?style=flat-square&labelColor=black"/>  | <img alt="Watchers" src="https://img.shields.io/github/watchers/farfarfun/funtable?style=flat-square&labelColor=black"/>  | [![funtable](https://static.pepy.tech/personalized-badge/funtable?period=total&units=international_system&left_color=black&right_color=red&left_text=Downloads)](https://pepy.tech/project/funtable)    | ![PyPI - Version](https://img.shields.io/pypi/v/funtable)  | ![PyPI - Format](https://img.shields.io/pypi/format/funtable)  | [![PyPi](https://img.shields.io/badge/PyPi-black?style=flat-square&logo=pypi)](https://pypi.org/project/funtable)  |
@@ -144,7 +145,7 @@
 
 ## 🔭 其他组织的产物
 
-本组织以通用 Python 工具为主，以下产品线分属各子组织（`fundrive` 系列与 uTools 插件已由本组织迁出，原 `farfarfun/<repo>` 链接继续重定向）：
+本组织以通用 Python 工具为主，以下产品线分属各子组织（`fundrive`、`funread` 系列与 uTools 插件已由本组织迁出，原 `farfarfun/<repo>` 链接继续重定向）：
 
 ### ☁️ 网盘 / 云存储 → [farfarfun-drive](https://github.com/farfarfun-drive)
 - **[fundrive](https://github.com/farfarfun-drive/fundrive)** - 统一的网盘 / 云存储操作接口框架，一套 API 打通 20+ 服务
@@ -154,6 +155,11 @@
 ```bash
 pip install fundrive fundrive-alipan fundrive-quark   # 主框架与按需安装的驱动
 ```
+
+### 📖 阅读 / 书源 → [farfarfun-read](https://github.com/farfarfun-read)
+- **[funread](https://github.com/farfarfun-read/funread)** - Legado 书源与 RSS 源的管理、规则解析与阅读核心库
+- **[funread-api](https://github.com/farfarfun-read/funread-api)** / **[funread-web](https://github.com/farfarfun-read/funread-web)** / **[funread-client](https://github.com/farfarfun-read/funread-client)** - 自托管阅读后端、Web/桌面/Android 壳与 Flutter 客户端
+- **[funread-cache](https://github.com/farfarfun-read/funread-cache)** / **[funread-dev](https://github.com/farfarfun-read/funread-dev)** - 书源与 RSS 快照仓库及联合开发编排仓库
 
 ### 🧩 uTools 插件 → [farfarfun-utools](https://github.com/farfarfun-utools)
 - **[utools-funchat](https://github.com/farfarfun-utools/utools-funchat)** - 多角色 AI 聊天，内置角色市场、话题回溯
