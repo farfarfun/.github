@@ -23,14 +23,14 @@
 
 | 组织 | 方向 | 定位与核心产物 | 公开仓库 |
 |------|------|----------------|----------|
-| **[farfarfun](https://github.com/farfarfun)**（本组织） | 通用工具链 / 孵化 | `far*` 基础库、`fun*` 领域库、Rust CLI（`fundeploy` / `funsecret` / `funget`）、统一包源 `packages` 与新项目孵化 | 129 |
-| [farfarfun-drive](https://github.com/farfarfun-drive) | 网盘 / 云存储 | `fundrive` 统一接口框架、5 个独立网盘驱动（阿里云盘 / 百度 / 蓝奏 / 夸克 / 115）与蓝奏云 SDK/客户端 | 13 |
-| [farfarfun-read](https://github.com/farfarfun-read) | 阅读 / 书源 | FunRead（趣读）Android 原生独立阅读器、自托管全栈阅读服务（API / Web / Flutter 全端）与书源快照分发 | 8 |
-| [farfarfun-utools](https://github.com/farfarfun-utools) | uTools 插件 / 启动器 | 15 款本地优先 uTools 效率插件、Orbit 跨平台桌面启动器与 FunMobile Android 伴侣应用 | 22 |
-| [farfarfun-skill](https://github.com/farfarfun-skill) | AI Agent Skill（源头） | 自研 AI Agent Skill 的源头仓库，覆盖项目治理、服务工程与多语言开发规范，PR / Issue 请提交至此 | 7 |
-| [farfarfun-skills](https://github.com/farfarfun-skills) | Skill 聚合镜像 | 汇集 21 个社区热门 Skill fork 与 4 个自研 Skill 镜像，每小时与上游同步并镜像至 Gitee | 27 |
-| [farfarfun-action](https://github.com/farfarfun-action) | GitHub Actions / 工具 | 跨平台仓库镜像（`mirror-repo`）、fork 同步（`sync-forks`）与 uTools UPXS 打包工具链（`utools-devtools`） | 4 |
-| [farfarfun-game](https://github.com/farfarfun-game) | 游戏产品线 | FunGame 多端客户端封装壳（iOS / Android / macOS / Linux）与游戏生态 | 2 |
+| <img src="https://farfarfun.com/brand/png/icon/farfarfun-64.png" alt="" width="24"> **[farfarfun](https://github.com/farfarfun)**（本组织） | 通用工具链 / 孵化 | `far*` 基础库、`fun*` 领域库、Rust CLI（`fundeploy` / `funsecret` / `funget`）、统一包源 `packages` 与新项目孵化 | 129 |
+| <img src="https://farfarfun.com/brand/png/icon/drive-64.png" alt="" width="24"> [farfarfun-drive](https://github.com/farfarfun-drive) | 网盘 / 云存储 | `fundrive` 统一接口框架、5 个独立网盘驱动（阿里云盘 / 百度 / 蓝奏 / 夸克 / 115）与蓝奏云 SDK/客户端 | 13 |
+| <img src="https://farfarfun.com/brand/png/icon/funread-64.png" alt="" width="24"> [farfarfun-read](https://github.com/farfarfun-read) | 阅读 / 书源 | FunRead（趣读）Android 原生独立阅读器、自托管全栈阅读服务（API / Web / Flutter 全端）与书源快照分发 | 8 |
+| <img src="https://farfarfun.com/brand/png/icon/utools-64.png" alt="" width="24"> [farfarfun-utools](https://github.com/farfarfun-utools) | uTools 插件 / 启动器 | 15 款本地优先 uTools 效率插件、Orbit 跨平台桌面启动器与 FunMobile Android 伴侣应用 | 22 |
+| <img src="https://farfarfun.com/brand/png/icon/skill-64.png" alt="" width="24"> [farfarfun-skill](https://github.com/farfarfun-skill) | AI Agent Skill（源头） | 自研 AI Agent Skill 的源头仓库，覆盖项目治理、服务工程与多语言开发规范，PR / Issue 请提交至此 | 7 |
+| <img src="https://farfarfun.com/brand/png/icon/skills-64.png" alt="" width="24"> [farfarfun-skills](https://github.com/farfarfun-skills) | Skill 聚合镜像 | 汇集 21 个社区热门 Skill fork 与 4 个自研 Skill 镜像，每小时与上游同步并镜像至 Gitee | 27 |
+| <img src="https://farfarfun.com/brand/png/icon/action-64.png" alt="" width="24"> [farfarfun-action](https://github.com/farfarfun-action) | GitHub Actions / 工具 | 跨平台仓库镜像（`mirror-repo`）、fork 同步（`sync-forks`）与 uTools UPXS 打包工具链（`utools-devtools`） | 4 |
+| <img src="https://farfarfun.com/brand/png/icon/game-64.png" alt="" width="24"> [farfarfun-game](https://github.com/farfarfun-game) | 游戏产品线 | FunGame 多端客户端封装壳（iOS / Android / macOS / Linux）与游戏生态 | 2 |
 
 > **如何快速找到目标仓库**：通用工具与 CLI 看本组织；网盘驱动看 `farfarfun-drive`；阅读器与书源看 `farfarfun-read`；uTools 插件与 Orbit 启动器看 `farfarfun-utools`；提交 Skill PR / Issue 看 `farfarfun-skill`，批量安装 Skill 看 `farfarfun-skills`；复用 GitHub Actions 看 `farfarfun-action`；FunGame 客户端看 `farfarfun-game`。
 
@@ -41,10 +41,10 @@
 | 项目 | 所属组织 | 用途 | 交付 |
 |------|----------|------|------|
 | [fundeploy](https://github.com/farfarfun/fundeploy) | `farfarfun` | 一条命令管理开发工具链、本机服务与包镜像源（Rust 静态单二进制） | [Releases](https://github.com/farfarfun/fundeploy/releases) · [packages](https://github.com/farfarfun/packages) |
-| [funsecret](https://github.com/farfarfun/funsecret) | `farfarfun` | 本地优先加密密钥管理，支持 SQLite / MySQL / PostgreSQL 双向同步（Rust CLI + 零依赖 Python 扩展） | [![PyPI](https://img.shields.io/pypi/v/funsecret?style=flat-square)](https://pypi.org/project/funsecret/) |
+| <img src="https://farfarfun.com/brand/png/icon/funsecret-64.png" alt="" width="24"> [funsecret](https://github.com/farfarfun/funsecret) | `farfarfun` | 本地优先加密密钥管理，支持 SQLite / MySQL / PostgreSQL 双向同步（Rust CLI + 零依赖 Python 扩展） | [![PyPI](https://img.shields.io/pypi/v/funsecret?style=flat-square)](https://pypi.org/project/funsecret/) |
 | [packages](https://github.com/farfarfun/packages) | `farfarfun` | 统一的 APT 仓库与 Homebrew tap，一次配置即可 `apt install` / `brew install` 组织内全部包 | [farfarfun.github.io/packages](https://farfarfun.github.io/packages/) |
-| [funclash](https://github.com/farfarfun/funclash) | `farfarfun` | 基于 mihomo 的跨平台代理客户端（Android / Windows / macOS / Linux），开源无广告 | [Releases](https://github.com/farfarfun/funclash/releases) |
-| [funread-app](https://github.com/farfarfun-read/funread-app) | `farfarfun-read` | FunRead（趣读）Android 原生独立阅读器，支持自定义书源、本地多格式电子书与朗读听书 | [![Release](https://img.shields.io/github/v/release/farfarfun-read/funread-app?style=flat-square)](https://github.com/farfarfun-read/funread-app/releases) |
+| <img src="https://farfarfun.com/brand/png/icon/funclash-64.png" alt="" width="24"> [funclash](https://github.com/farfarfun/funclash) | `farfarfun` | 基于 mihomo 的跨平台代理客户端（Android / Windows / macOS / Linux），开源无广告 | [Releases](https://github.com/farfarfun/funclash/releases) |
+| <img src="https://farfarfun.com/brand/png/icon/funread-64.png" alt="" width="24"> [funread-app](https://github.com/farfarfun-read/funread-app) | `farfarfun-read` | FunRead（趣读）Android 原生独立阅读器，支持自定义书源、本地多格式电子书与朗读听书 | [![Release](https://img.shields.io/github/v/release/farfarfun-read/funread-app?style=flat-square)](https://github.com/farfarfun-read/funread-app/releases) |
 | [orbit-launcher](https://github.com/farfarfun-utools/orbit-launcher) | `farfarfun-utools` | Electron + Rust（`napi-rs`）跨平台桌面启动器与本地 uTools 插件宿主 | [Releases](https://github.com/farfarfun-utools/orbit-launcher/releases) |
 
 ---
@@ -57,9 +57,9 @@
 |------|------|------|
 | [fundeploy](https://github.com/farfarfun/fundeploy) | Rust 单二进制环境与服务管理工具：统一管理开发工具链、常驻服务、镜像源与 `skills-sync` | [Releases](https://github.com/farfarfun/fundeploy/releases) |
 | [packages](https://github.com/farfarfun/packages) | 组织共用 APT 源与 Homebrew tap，各项目发版自动重建索引与 formula | [文档](https://farfarfun.github.io/packages/) |
-| [funbuild](https://github.com/farfarfun/funbuild) | Python / 前端 / Rust / Flutter 多栈构建发布工具：自动匹配 UV / Poetry / npm / maturin / Cargo | [![PyPI](https://img.shields.io/pypi/v/funbuild?style=flat-square)](https://pypi.org/project/funbuild/) |
-| [funsecret](https://github.com/farfarfun/funsecret) | Rust 原生 CLI + 零依赖 Python 扩展：多级分类加密密钥管理与多数据库同步 | [![PyPI](https://img.shields.io/pypi/v/funsecret?style=flat-square)](https://pypi.org/project/funsecret/) |
-| [funget](https://github.com/farfarfun/funget) | Rust 原生 CLI + 零依赖 Python 扩展：Range 并发下载、断点续传与 HTTP 上传 | [![PyPI](https://img.shields.io/pypi/v/funget?style=flat-square)](https://pypi.org/project/funget/) |
+| <img src="https://farfarfun.com/brand/png/icon/funbuild-64.png" alt="" width="24"> [funbuild](https://github.com/farfarfun/funbuild) | Python / 前端 / Rust / Flutter 多栈构建发布工具：自动匹配 UV / Poetry / npm / maturin / Cargo | [![PyPI](https://img.shields.io/pypi/v/funbuild?style=flat-square)](https://pypi.org/project/funbuild/) |
+| <img src="https://farfarfun.com/brand/png/icon/funsecret-64.png" alt="" width="24"> [funsecret](https://github.com/farfarfun/funsecret) | Rust 原生 CLI + 零依赖 Python 扩展：多级分类加密密钥管理与多数据库同步 | [![PyPI](https://img.shields.io/pypi/v/funsecret?style=flat-square)](https://pypi.org/project/funsecret/) |
+| <img src="https://farfarfun.com/brand/png/icon/funget-64.png" alt="" width="24"> [funget](https://github.com/farfarfun/funget) | Rust 原生 CLI + 零依赖 Python 扩展：Range 并发下载、断点续传与 HTTP 上传 | [![PyPI](https://img.shields.io/pypi/v/funget?style=flat-square)](https://pypi.org/project/funget/) |
 | [farcache](https://github.com/farfarfun/farcache) | 轻量 Python 函数缓存装饰器：内存 / 磁盘 / Pickle 策略，原生支持 `async` | [![PyPI](https://img.shields.io/pypi/v/farcache?style=flat-square)](https://pypi.org/project/farcache/) |
 | [farlog](https://github.com/farfarfun/farlog) | 基于 Loguru 的轻量日志库：按名称拆分日志文件，内置按日轮转、gzip 压缩与保留策略 | [![PyPI](https://img.shields.io/pypi/v/farlog?style=flat-square)](https://pypi.org/project/farlog/) |
 | [funfile](https://github.com/farfarfun/funfile) | 文件、归档与序列化实用工具库 | [![PyPI](https://img.shields.io/pypi/v/funfile?style=flat-square)](https://pypi.org/project/funfile/) |
