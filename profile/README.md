@@ -25,7 +25,7 @@
 |------|------|----------------|----------|
 | <img src="https://farfarfun.com/brand/png/icon/farfarfun-64.png" alt="" width="24"> **[farfarfun](https://github.com/farfarfun)**（本组织） | 通用工具链 / 孵化 | `far*` 基础库、`fun*` 领域库、Rust CLI（`fundeploy` / `funsecret` / `funget`）、统一包源 `packages` 与新项目孵化 | 129 |
 | <img src="https://farfarfun.com/brand/png/icon/drive-64.png" alt="" width="24"> [farfarfun-drive](https://github.com/farfarfun-drive) | 网盘 / 云存储 | `fundrive` 统一接口框架、5 个独立网盘驱动（阿里云盘 / 百度 / 蓝奏 / 夸克 / 115）与蓝奏云 SDK/客户端 | 13 |
-| <img src="https://farfarfun.com/brand/png/icon/funread-64.png" alt="" width="24"> [farfarfun-read](https://github.com/farfarfun-read) | 阅读 / 书源 | FunRead（趣读）Android 原生独立阅读器、自托管全栈阅读服务（API / Web / Flutter 全端）与书源快照分发 | 8 |
+| <img src="https://farfarfun.com/brand/png/icon/read-64.png" alt="" width="24"> [farfarfun-read](https://github.com/farfarfun-read) | 阅读 / 书源 | FunRead（趣读）Android 原生独立阅读器、自托管全栈阅读服务（API / Web / Flutter 全端）与书源快照分发 | 8 |
 | <img src="https://farfarfun.com/brand/png/icon/utools-64.png" alt="" width="24"> [farfarfun-utools](https://github.com/farfarfun-utools) | uTools 插件 / 启动器 | 15 款本地优先 uTools 效率插件、Orbit 跨平台桌面启动器与 FunMobile Android 伴侣应用 | 22 |
 | <img src="https://farfarfun.com/brand/png/icon/skill-64.png" alt="" width="24"> [farfarfun-skill](https://github.com/farfarfun-skill) | AI Agent Skill（源头） | 自研 AI Agent Skill 的源头仓库，覆盖项目治理、服务工程与多语言开发规范，PR / Issue 请提交至此 | 7 |
 | <img src="https://farfarfun.com/brand/png/icon/skills-64.png" alt="" width="24"> [farfarfun-skills](https://github.com/farfarfun-skills) | Skill 聚合镜像 | 汇集 21 个社区热门 Skill fork 与 4 个自研 Skill 镜像，每小时与上游同步并镜像至 Gitee | 27 |
